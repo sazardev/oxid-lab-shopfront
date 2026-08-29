@@ -1,0 +1,14 @@
+[project]
+name = "shopfront"
+pause_after = "2m"
+destroy_after = "7d"
+
+[build]
+context = "."
+dockerfile = "Dockerfile"
+memory_limit_mb = 128
+cpu_limit_millicores = 250
+
+[routing]
+base_domain = "shopfront.local.dev"
+port = 8000
