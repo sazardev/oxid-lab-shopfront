@@ -12,3 +12,8 @@ cpu_limit_millicores = 250
 [routing]
 base_domain = "shopfront.local.dev"
 port = 8000
+
+[dependencies.db]
+type = "postgres"
+shared_instance = "lab-pg"
+inject_url_as = "DATABASE_URL"
