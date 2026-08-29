@@ -13,6 +13,8 @@ class H(http.server.BaseHTTPRequestHandler):
         self.wfile.write(body)
 
     def do_GET(self):
+        if self.path.startswith("/auth"):
+            return self._send(200, {"refresh": "rotating"})
         if self.path.startswith("/health"):
             return self._send(200, {"ok": True})
         if self.path.startswith("/env"):
