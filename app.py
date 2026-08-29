@@ -27,7 +27,7 @@ class H(http.server.BaseHTTPRequestHandler):
             "host": socket.gethostname(),
             "uptime_s": round(time.time() - BOOT, 1),
             "path": self.path,
-            "checkout": "v2-express",
+            "checkout": "v3-ROTO-EN-PROD",
         })
 
     def log_message(self, fmt, *args):
