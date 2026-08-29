@@ -27,6 +27,7 @@ class H(http.server.BaseHTTPRequestHandler):
             "host": socket.gethostname(),
             "uptime_s": round(time.time() - BOOT, 1),
             "path": self.path,
+            "dev": 1,
         })
 
     def log_message(self, fmt, *args):
