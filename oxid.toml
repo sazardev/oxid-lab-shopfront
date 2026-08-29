@@ -6,7 +6,7 @@ destroy_after = "7d"
 [build]
 context = "."
 dockerfile = "Dockerfile"
-memory_limit_mb = 128
+memory_limit_mb = 200000
 cpu_limit_millicores = 250
 
 [routing]
